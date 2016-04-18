@@ -1,3 +1,23 @@
+1.5.3 (compared to 1.5.2)
+
+- Fix the issue that "enabled" attribute for @Test doesn't work.
+
+1.5.2 (compared to 1.5.1)
+
+- Fix install issue by adding CHANGELOG file.
+
+1.5.1 (compared to 1.4.3)
+
+- Add documentation for ptest: https://github.com/KarlGong/ptest/wiki/documentation
+
+- Add "assert_that" assertion.
+
+- Ignore the test group if no group features are used.
+
+- Support run_group for @TestClass.
+
+- Support expected_exceptions for @Test.
+
 1.4.3 (compared to 1.4.2)
 
 - Add command option -m(--mergexunitxmls) to merge the xunit result xmls.
