@@ -1,5 +1,21 @@
 Change Log
 ----------
+1.7.3 (compared to 1.7.2)
+
+- Support displaying webdriver's logs in html report.
+
+1.7.2 (compared to 1.7.1)
+
+- Fix @Test data provider issue in python 3.
+
+- Fix @Test timeout issue.
+
+1.7.1 (compared to 1.7.0)
+
+- Improve performance of data provider.
+
+- Fix read property file issue.
+
 1.7.0 (compared to 1.6.0)
 
 - Support data provider for @Test.
