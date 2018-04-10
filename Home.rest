@@ -1,7 +1,0 @@
-Welcome to the ptest wiki!
-
-`Readme </KarlGong/ptest/wiki/readme>`_ 
-
-`Documentation </KarlGong/ptest/wiki/documentation>`_ 
-
-`Changelog </KarlGong/ptest/wiki/changelog>`_ 
