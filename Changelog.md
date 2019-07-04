@@ -1,4 +1,20 @@
 ## Change Log
+1.9.5 (compared to 1.9.4)
+
+- Support empty data_provider.
+
+1.9.4 (compared to 1.9.3)
+
+- Fix race condition issue.
+
+1.9.3 (compared to 1.9.2)
+
+- Fix that ptest is broken with too many parallel test cases.
+
+1.9.2 (compared to 1.9.1)
+
+- Support callable subject in assert_that assertion.
+
 1.9.1 (compared to 1.9.0)
 
 - Add timestamp for log in html report.
